@@ -1,0 +1,12 @@
+project:
+  name: chatbot
+  base_path: /home/deepak/chatbot
+
+llm:
+  provider: ollama       # ollama | openai | gemini
+  model_id: qwen2.5:14b  # model name based on provider
+
+  # For API-based providers
+  api_key: ""            # set when using openai/gemini
+  temperature: 0.2
+  max_tokens: 2048
